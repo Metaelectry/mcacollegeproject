@@ -1,0 +1,13 @@
+{
+  "name": "AdaptiQuiz",
+  "description": "A dynamic learning platform that personalizes student progress through interactive quizzes.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Personalized Learning",
+    "Real-time Analytics",
+    "Role-based Access Control"
+  ]
+}
